@@ -51,7 +51,7 @@
           </div>
         </div>
         <div class="resume-section">
-          <a href="/Mukal_Resume.pdf" download="Mukal_Dadhwal_Resume.pdf" class="resume-button">
+          <a href="https://drive.google.com/file/d/1bdGIxaMin6SPEKYotQz4A22guIu4k-1E/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="resume-button">
             Download Resume
           </a>
        </div>
